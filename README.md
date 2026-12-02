@@ -1,6 +1,6 @@
 # Portail web du support de proximité
 
-> Projet réalisé pendant mon stage de technicien support de proximité chez **Fnac Darty** (siège d'Ivry-sur-Seine, début 2026), dans le cadre de mon BUT Informatique (IUT de Villetaneuse).
+> Projet réalisé pendant mon stage de technicien support de proximité chez **Fnac Darty** (siège d'Ivry-sur-Seine, début 2026), dans le cadre de ma deuxième année de BUT en Informatique (IUT de Villetaneuse).
 
 L'équipe support utilisait chaque jour une multitude de sites (outil de tickets ITSM, messagerie, Teams, cartographie des étages, portail cloud, RH…). Ces liens étaient éparpillés, et cela freinait surtout les nouveaux arrivants. J'ai proposé un **portail local** qui regroupe toutes ces ressources sur une seule page. Il a été présenté en réunion, ajusté selon les retours de l'équipe, puis **adopté comme outil quotidien**.
 
@@ -42,4 +42,4 @@ Aucune installation n'est nécessaire : ouvrez `index.html` dans un navigateur, 
 Cette version est une **reconstitution anonymisée** du portail déployé en interne. Toutes les adresses internes de l'entreprise (outil ITSM, cartographie, portails RH), les noms des bâtiments et les liens privés ont été **remplacés par des exemples**, pour la sécurité de l'entreprise et la confidentialité de ses collaborateurs. La structure, le design et le fonctionnement sont identiques à l'original.
 
 ---
-*Auteur : Kadir Cassel — BUT Informatique, IUT de Villetaneuse*
+*Auteur : Kadir Cassel - BUT Informatique, IUT de Villetaneuse*
