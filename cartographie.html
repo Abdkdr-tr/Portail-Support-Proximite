@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Cartographie</title>
+        <link rel="stylesheet" href="css/cartographie.css">
+    </head>
+    <body>
+
+        <div class="carte-principale">
+            <h1>Cartographie optimisée</h1>
+
+            <div class="barre-selection">
+                <div class="selection">
+                    <label for="emplacement">Choisir le Bâtiment et l'Étage</label>
+                    <!-- Ouvre le plan dans un nouvel onglet dès qu'un étage est sélectionné -->
+                    <select id="emplacement" onchange="if(this.value) window.open(this.value);">
+                        <option value="">Sélectionner un emplacement</option>
+
+                        <!-- Regroupement des options par bâtiment pour une meilleure organisation.
+                             Les adresses réelles de l'outil de cartographie ont été remplacées par des exemples :
+                             il suffit de remplacer "https://cartographie.exemple.fr" par l'adresse de l'outil. -->
+                        <optgroup label="Bâtiment A">
+                            <option value="https://cartographie.exemple.fr/batiment-a/r1">Bâtiment A - 1er Étage</option>
+                            <option value="https://cartographie.exemple.fr/batiment-a/r2">Bâtiment A - 2ème Étage</option>
+                            <option value="https://cartographie.exemple.fr/batiment-a/r3">Bâtiment A - 3ème Étage</option>
+                            <option value="https://cartographie.exemple.fr/batiment-a/r4">Bâtiment A - 4ème Étage</option>
+                            <option value="https://cartographie.exemple.fr/batiment-a/r5">Bâtiment A - 5ème Étage</option>
+                            <option value="https://cartographie.exemple.fr/batiment-a/r6">Bâtiment A - 6ème Étage</option>
+                        </optgroup>
+
+                        <optgroup label="Bâtiment B">
+                            <option value="https://cartographie.exemple.fr/batiment-b/r2">Bâtiment B - 2ème Étage</option>
+                            <option value="https://cartographie.exemple.fr/batiment-b/r3">Bâtiment B - 3ème Étage</option>
+                        </optgroup>
+                    </select>
+                </div>
+            </div>
+
+            <div class="pavet">
+                <p class="texte-pavet">
+                    <b>Support de Proximité</b>
+                    <br>
+                    Sélectionnez un étage pour ouvrir automatiquement la carte dans un nouvel onglet.
+                </p>
+            </div>
+        </div>
+    </body>
+</html>
